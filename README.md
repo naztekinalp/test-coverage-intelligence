@@ -4,10 +4,15 @@
 
 ![Coverage Intelligence](https://img.shields.io/badge/focus-risk%20%2B%20coverage-orange)
 ![TypeScript](https://img.shields.io/badge/language-TypeScript-blue)
+![License](https://img.shields.io/badge/license-MIT-blue)
 
 **Test Coverage Intelligence** helps teams understand *where* their coverage is weak and *why* it matters — by combining coverage data with risk and change frequency.
 
 ---
+
+## Screenshots
+
+![Priority Heatmap](screenshots/priority-heatmap.svg)
 
 ![Heatmap](screenshots/heatmap.svg)
 
@@ -41,6 +46,9 @@ A risk-aware view of coverage that answers:
 | Payments   | 62%      | High | High    | **P0**   |
 | Auth       | 91%      | Med  | Low     | P2       |
 | Reporting  | 45%      | High | Med     | **P0**   |
+| Checkout   | 78%      | Med  | High    | P1       |
+
+**Recommendation:** Automate Payments and Reporting first — highest exposure.
 
 ## Quick Start
 

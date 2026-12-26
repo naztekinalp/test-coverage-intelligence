@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500">
+  <rect width="1100" height="500" fill="#0f172a"/>
+  <text x="40" y="50" font-family="system-ui" font-size="24" font-weight="700" fill="#f8fafc">Coverage Intelligence — Priority Heatmap</text>
+  <rect x="40" y="80" width="200" height="80" fill="#ef4444" rx="8"/>
+  <text x="60" y="125" font-family="system-ui" font-size="16" fill="white">Payments 62% P0</text>
+  <rect x="260" y="80" width="200" height="80" fill="#f97316" rx="8"/>
+  <text x="280" y="125" font-family="system-ui" font-size="16" fill="white">Reporting 45% P0</text>
+  <rect x="480" y="80" width="200" height="80" fill="#eab308" rx="8"/>
+  <text x="500" y="125" font-family="system-ui" font-size="16" fill="black">Checkout 78% P1</text>
+  <rect x="700" y="80" width="200" height="80" fill="#22c55e" rx="8"/>
+  <text x="720" y="125" font-family="system-ui" font-size="16" fill="white">Auth 91% P2</text>
+</svg>
