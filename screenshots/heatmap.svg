@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#0f172a"/>
+  <text x="40" y="50" fill="#e2e8f0" font-size="24" font-family="system-ui">Coverage Intelligence</text>
+  <rect x="40" y="100" width="700" height="40" rx="4" fill="#dc2626"/>
+  <text x="60" y="126" fill="#fff" font-size="14" font-family="system-ui">Reporting — 45% — P0</text>
+  <rect x="40" y="160" width="700" height="40" rx="4" fill="#dc2626"/>
+  <text x="60" y="186" fill="#fff" font-size="14" font-family="system-ui">Payments — 62% — P0</text>
+  <rect x="40" y="220" width="700" height="40" rx="4" fill="#f59e0b"/>
+  <text x="60" y="246" fill="#000" font-size="14" font-family="system-ui">Notifications — 78% — P1</text>
+  <rect x="40" y="280" width="700" height="40" rx="4" fill="#22c55e"/>
+  <text x="60" y="306" fill="#000" font-size="14" font-family="system-ui">Auth — 91% — P2</text>
+</svg>
