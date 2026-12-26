@@ -3,6 +3,7 @@
 > Stop chasing percentages. Start covering what actually matters.
 
 ![Coverage Intelligence](https://img.shields.io/badge/focus-risk%20%2B%20coverage-orange)
+![TypeScript](https://img.shields.io/badge/language-TypeScript-blue)
 
 **Test Coverage Intelligence** helps teams understand *where* their coverage is weak and *why* it matters — by combining coverage data with risk and change frequency.
 
@@ -27,7 +28,7 @@ A risk-aware view of coverage that answers:
 - Priority ranking (P0 / P1 / P2)
 - Gap detection
 - Clear automation recommendations
-- Heatmap-style visualization
+- TypeScript engine for prioritization
 
 ## Sample Insight
 
@@ -37,12 +38,33 @@ A risk-aware view of coverage that answers:
 | Auth       | 91%      | Med  | Low     | P2       |
 | Reporting  | 45%      | High | Med     | **P0**   |
 
+## Quick Start
+
+```bash
+npm install
+npx ts-node src/analyze.ts
+```
+
+Sample data is in `examples/modules.json`.
+
 ## How it works
 
-1. Ingest coverage reports (Istanbul, JaCoCo, etc.)
+1. Ingest coverage reports (Playwright / Istanbul, etc.)
 2. Overlay risk and git change data
 3. Rank modules by real exposure
 4. Recommend the next best automation investments
+
+## Project Structure
+
+```
+src/
+  analyze.ts    # Main prioritization
+  priority.ts   # P0 / P1 / P2 ranking
+  hotspots.ts   # Change + coverage hotspots
+  index.ts      # Exports
+examples/       # Sample data and output
+docs/           # Guides
+```
 
 ## Roadmap
 
