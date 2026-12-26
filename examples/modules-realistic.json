@@ -1,0 +1,8 @@
+[
+  { "name": "Payments", "coverage": 62, "risk": "High", "changes": 28 },
+  { "name": "Auth", "coverage": 91, "risk": "Medium", "changes": 6 },
+  { "name": "Checkout", "coverage": 71, "risk": "High", "changes": 19 },
+  { "name": "Reporting", "coverage": 45, "risk": "High", "changes": 14 },
+  { "name": "Notifications", "coverage": 78, "risk": "Low", "changes": 8 },
+  { "name": "Profile", "coverage": 88, "risk": "Low", "changes": 3 }
+]
