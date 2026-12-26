@@ -1,0 +1,6 @@
+[
+  {"module": "Payments", "coverage": 62, "risk": "High", "changes": 47, "priority": "P0"},
+  {"module": "Auth", "coverage": 91, "risk": "Medium", "changes": 12, "priority": "P2"},
+  {"module": "Reporting", "coverage": 45, "risk": "High", "changes": 28, "priority": "P0"},
+  {"module": "Notifications", "coverage": 78, "risk": "Low", "changes": 9, "priority": "P3"}
+]
