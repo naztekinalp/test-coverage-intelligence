@@ -1,24 +1,24 @@
 # Test Coverage Intelligence
 
-> Stop measuring coverage. Start managing risk.
+<p align="center">
+  <img src="https://img.shields.io/badge/focus-risk%20%2B%20coverage-orange" alt="Focus">
+  <img src="https://img.shields.io/badge/TypeScript-blue" alt="TypeScript">
+  <img src="https://img.shields.io/badge/license-MIT-blue" alt="License">
+</p>
 
-![Coverage Intelligence](https://img.shields.io/badge/focus-risk%20%2B%20coverage-orange)
-![TypeScript](https://img.shields.io/badge/language-TypeScript-blue)
-![License](https://img.shields.io/badge/license-MIT-blue)
-
-**Test Coverage Intelligence** combines coverage data with risk and change frequency so teams can see where they are actually exposed — not just where the percentage looks good.
-
----
-
-## Screenshots
-
-![Professional Heatmap](screenshots/heatmap-professional.jpg)
+<p align="center">
+  <strong>Stop measuring coverage. Start managing risk.</strong>
+</p>
 
 ---
+
+Test Coverage Intelligence combines coverage data with risk and change frequency so teams can see where they are actually exposed — not just where the percentage looks good.
+
+![Heatmap](screenshots/heatmap-professional.jpg)
 
 ## The Problem
 
-"We have 82% coverage" does not tell you whether the most critical and frequently changing code is tested.
+“We have 82% coverage” does not tell you whether the most critical and frequently changing code is tested.
 
 ## The Solution
 
@@ -56,7 +56,7 @@ npx ts-node src/analyze.ts
 
 Sample data in `examples/modules.json`.
 
-## Who it's for
+## Who It's For
 
 - QA Leads and Engineering Managers who want smarter testing investment
 - Teams tired of coverage theater
@@ -68,6 +68,10 @@ Sample data in `examples/modules.json`.
 - Git history hotspot analysis
 - AI-generated missing scenario suggestions
 - Trend tracking across releases
+
+## License
+
+MIT
 
 ---
 
