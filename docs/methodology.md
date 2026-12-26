@@ -1,10 +1,15 @@
 # Methodology
 
-Coverage % alone is misleading.  
-This product combines:
+Coverage percentage alone is not enough. This product combines three signals:
 
-1. **Coverage** (how much is tested)
-2. **Risk** (business impact + historical bugs)
-3. **Change frequency** (how often the code changes)
+1. **Coverage** — How much of the code is tested
+2. **Risk** — Business impact + historical defect density
+3. **Change Frequency** — How often the code changes (hotspots)
 
-Priority = High Risk + Low Coverage + High Change = Automate first.
+## Priority Formula
+
+```
+Priority = (Risk × Change Frequency) / Coverage
+```
+
+High result = automate or test first.
