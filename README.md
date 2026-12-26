@@ -9,6 +9,10 @@
 
 ---
 
+![Heatmap](screenshots/heatmap.svg)
+
+---
+
 ## The Problem
 
 "We have 82% coverage" doesn't tell you if the most critical and frequently changing code is tested.
@@ -64,6 +68,7 @@ src/
   index.ts      # Exports
 examples/       # Sample data and output
 docs/           # Guides
+screenshots/    # Product visuals
 ```
 
 ## Roadmap
