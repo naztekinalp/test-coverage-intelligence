@@ -1,0 +1,13 @@
+{
+  "name": "test-coverage-intelligence",
+  "version": "1.0.0",
+  "description": "Risk-based coverage analysis and gap detection",
+  "scripts": {
+    "build": "tsc",
+    "analyze": "ts-node src/analyze.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.2"
+  }
+}
